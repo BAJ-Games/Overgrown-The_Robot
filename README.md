@@ -10,6 +10,8 @@ Your next objective: venture out to find a forest biome, returning to the hall t
 
 ***Your adventure has only just begun!***
 
+https://github.com/user-attachments/assets/93841dce-fec3-4d09-96a7-b9d30c8368d8
+
 # CREDITS
 
 <details>
