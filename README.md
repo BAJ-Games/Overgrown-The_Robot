@@ -1,7 +1,14 @@
 # Overgrown - The Robot
-Post Shutdown Exploration - Explore the wild and upgrade yourself
+**Post Shutdown Exploration - Explore the wild and upgrade yourself!**
 
-We dont't want to say TOO much about the game by now, but it will be great.
+# PROLOGUE
+
+***"Finally, you step out of the shutdown hall into the blinding light of an endless desert.
+Your next objective: venture out to find a forest biome, returning to the hall to recharge as you scavenge for spare parts, traces of humanity, and new allies. In this lonely world, thousands of years in the future, they will guide you through the wilderness and become your most loyal companions".***
+
+***Together, you’ll solve puzzles, tackle quests, and uncover much more. Most importantly, you’ll share an unforgettable journey and make the best friends of your life—if you can even call it that.***
+
+***Your adventure has only just begun!***
 
 # CREDITS
 
