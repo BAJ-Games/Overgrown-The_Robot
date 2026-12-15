@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://dqwgv1ahsvqio"]
+[gd_scene format=3 uid="uid://dqwgv1ahsvqio"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_788j8"]
 albedo_color = Color(1, 0, 0, 1)
@@ -87,50 +87,50 @@ bottom_radius = 0.575
 height = 1.185
 radial_segments = 4
 
-[node name="Lod10Example" type="Node3D"]
+[node name="Lod10Example" type="Node3D" unique_id=1541415536]
 
-[node name="Node3D" type="Node3D" parent="."]
+[node name="Node3D" type="Node3D" parent="." unique_id=1034604483]
 
-[node name="MeshInstance3D_LOD0" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD0" type="MeshInstance3D" parent="Node3D" unique_id=438912043]
 mesh = SubResource("SphereMesh_u4ac2")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD1" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD1" type="MeshInstance3D" parent="Node3D" unique_id=861874100]
 mesh = SubResource("TorusMesh_tjrnq")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD2" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD2" type="MeshInstance3D" parent="Node3D" unique_id=112042278]
 mesh = SubResource("BoxMesh_xyuxq")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD3" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD3" type="MeshInstance3D" parent="Node3D" unique_id=285594972]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.118133, 0)
 mesh = SubResource("PrismMesh_xnm4h")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD4" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD4" type="MeshInstance3D" parent="Node3D" unique_id=1401714055]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.246009, 0)
 mesh = SubResource("CylinderMesh_i1yhp")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD5" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD5" type="MeshInstance3D" parent="Node3D" unique_id=436592891]
 mesh = SubResource("CylinderMesh_bvmel")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD6" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD6" type="MeshInstance3D" parent="Node3D" unique_id=1630878095]
 mesh = SubResource("CylinderMesh_x8oip")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD7" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD7" type="MeshInstance3D" parent="Node3D" unique_id=334838756]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.246009, 0)
 mesh = SubResource("CylinderMesh_dp7xj")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD8" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD8" type="MeshInstance3D" parent="Node3D" unique_id=1643658684]
 mesh = SubResource("CylinderMesh_8ctts")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3D_LOD9" type="MeshInstance3D" parent="Node3D"]
+[node name="MeshInstance3D_LOD9" type="MeshInstance3D" parent="Node3D" unique_id=1149547931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.126, 0)
 mesh = SubResource("CylinderMesh_w2aj8")
 skeleton = NodePath("../..")

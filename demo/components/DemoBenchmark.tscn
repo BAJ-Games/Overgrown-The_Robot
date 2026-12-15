@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dyt8c2xqmddo2"]
+[gd_scene format=3 uid="uid://dyt8c2xqmddo2"]
 
 [ext_resource type="Script" uid="uid://chstoagn42gbr" path="res://demo/src/DemoScene.gd" id="1_2gjn4"]
 [ext_resource type="PackedScene" uid="uid://d2jihfohphuue" path="res://demo/components/UI.tscn" id="2_3obxr"]
@@ -21,17 +21,17 @@ _shader_parameters = {
 &"region_blend": 0.25
 }
 
-[node name="Demo" type="Node"]
+[node name="Demo" type="Node" unique_id=683161460]
 script = ExtResource("1_2gjn4")
 
-[node name="UI" parent="." instance=ExtResource("2_3obxr")]
+[node name="UI" parent="." unique_id=908689630 instance=ExtResource("2_3obxr")]
 
-[node name="World" parent="." instance=ExtResource("3_b7ioy")]
+[node name="World" parent="." unique_id=1085348365 instance=ExtResource("3_b7ioy")]
 
-[node name="Player" parent="." instance=ExtResource("5_bwggt")]
+[node name="Player" parent="." unique_id=1165816594 instance=ExtResource("5_bwggt")]
 transform = Transform3D(0.134125, 0, -0.990965, 0, 1, 0, 0.990965, 0, 0.134125, 216.455, 103.968, -1835.34)
 
-[node name="Terrain3D" type="Terrain3D" parent="."]
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=962489104]
 data_directory = "res://demo/data"
 material = SubResource("Terrain3DMaterial_klrp5")
 assets = ExtResource("6_3r2au")
