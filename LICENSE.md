@@ -52,6 +52,7 @@ Additionally, this project contains third-party assets obtained from external we
 - https://poliigon.com (Poliigon Asset License)
 - https://ambientcg.com (CC0)
 - https://3dvalley.com (CC0)
+- https://cadhatch.com
 
 These third-party assets are not owned by BAJ-Games and remain subject to their respective authors' copyrights, licenses, and terms of use. Their inclusion in this project does not grant ownership or additional rights beyond those permitted by their original licenses.
 
