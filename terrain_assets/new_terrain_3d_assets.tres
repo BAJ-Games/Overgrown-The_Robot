@@ -1,58 +1,42 @@
 [gd_resource type="Terrain3DAssets" format=3 uid="uid://cohhlxa57d1p"]
 
+[ext_resource type="Texture2D" uid="uid://17rcnbdx2bsr" path="res://assets/3dtextures/chinese_cedar_bark_1k.gltf/textures/chinese_cedar_bark_diff_1k.jpg" id="1_gnjq7"]
 [ext_resource type="Texture2D" uid="uid://qpwsxhkx73pf" path="res://assets/3dtextures/GroundSand005/GroundSand005_COL_1K.jpg" id="1_vg0eb"]
+[ext_resource type="PackedScene" uid="uid://7wsdwfchsugc" path="res://assets/3dmodels/Own/Bushes/DeadBush.glb" id="1_w2mbb"]
+[ext_resource type="Texture2D" uid="uid://cxbmydh8hdkh5" path="res://assets/3dtextures/chinese_cedar_bark_1k.gltf/textures/chinese_cedar_bark_arm_1k.jpg" id="2_4iw1e"]
 [ext_resource type="Texture2D" uid="uid://cr1gdhymj023r" path="res://assets/3dtextures/GroundSand005/GroundSand005_NRM_1K.jpg" id="2_7vswp"]
 [ext_resource type="Texture2D" uid="uid://cl41xb8fuwmve" path="res://assets/3dtextures/mud_cracked_dry_riverbed_002_1k.gltf/textures/mud_cracked_dry_riverbed_002_diff_1k.jpg" id="3_avvia"]
+[ext_resource type="Texture2D" uid="uid://c5b1y2p0467os" path="res://assets/3dtextures/chinese_cedar_bark_1k.gltf/textures/chinese_cedar_bark_nor_gl_1k.jpg" id="3_r6pq8"]
 [ext_resource type="Texture2D" uid="uid://4yy4b6yjlf4k" path="res://assets/3dtextures/mud_cracked_dry_riverbed_002_1k.gltf/textures/mud_cracked_dry_riverbed_002_nor_gl_1k.jpg" id="4_w2mbb"]
 [ext_resource type="Texture2D" uid="uid://clwtlsetatbrk" path="res://assets/3dtextures/Water 0325/Water 0325b.jpg" id="5_avvia"]
 [ext_resource type="Texture2D" uid="uid://4kcnc5ic5ute" path="res://assets/3dtextures/Water 0325/Water 0325bnormal.jpg" id="6_w2mbb"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_avvia"]
-transparency = 4
-cull_mode = 2
-vertex_color_use_as_albedo = true
-backlight_enabled = true
-backlight = Color(0.5, 0.5, 0.5, 1)
-distance_fade_mode = 1
-distance_fade_min_distance = 128.0
-distance_fade_max_distance = 96.0
-metadata/terrain3d_generated_material = true
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xogoa"]
+albedo_texture = ExtResource("1_gnjq7")
+metallic = 1.0
+metallic_texture = ExtResource("2_4iw1e")
+normal_enabled = true
+normal_texture = ExtResource("3_r6pq8")
+uv1_triplanar = true
 
 [sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_w2mbb"]
-generated_type = 1
-height_offset = 0.5
-density = 10.0
-material_override = SubResource("StandardMaterial3D_avvia")
-last_lod = 0
-last_shadow_lod = 0
-lod0_range = 128.0
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnjq7"]
-transparency = 4
-cull_mode = 2
-vertex_color_use_as_albedo = true
-backlight_enabled = true
-backlight = Color(0.5, 0.5, 0.5, 1)
-distance_fade_mode = 1
-distance_fade_min_distance = 128.0
-distance_fade_max_distance = 96.0
-metadata/terrain3d_generated_material = true
-
-[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_y82sw"]
-id = 1
-generated_type = 1
-height_offset = 0.5
-density = 10.0
-material_override = SubResource("StandardMaterial3D_gnjq7")
+name = "DeadBush"
+scene_file = ExtResource("1_w2mbb")
+density = 1.0
+material_override = SubResource("StandardMaterial3D_xogoa")
 last_lod = 0
 last_shadow_lod = 0
 lod0_range = 128.0
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_mwllb"]
 name = "GroundSand005_COL_1K"
+albedo_color = Color(1, 1, 0.8, 1)
 albedo_texture = ExtResource("1_vg0eb")
 normal_texture = ExtResource("2_7vswp")
-roughness = 0.851
+normal_depth = 2.0
+roughness = 1.0
+detiling_rotation = 0.313
+detiling_shift = 0.063
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_g8cbx"]
 name = "mud_cracked_dry_riverbed_002_rough_1k"
@@ -67,5 +51,5 @@ albedo_texture = ExtResource("5_avvia")
 normal_texture = ExtResource("6_w2mbb")
 
 [resource]
-mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_w2mbb"), SubResource("Terrain3DMeshAsset_y82sw")])
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_w2mbb")])
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_mwllb"), SubResource("Terrain3DTextureAsset_g8cbx"), SubResource("Terrain3DTextureAsset_gnjq7")])
