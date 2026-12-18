@@ -2,19 +2,8 @@
 
 [ext_resource type="Terrain3DAssets" uid="uid://cohhlxa57d1p" path="res://terrain_assets/new_terrain_3d_assets.tres" id="1_co74m"]
 [ext_resource type="Material" uid="uid://byw46c32bjka2" path="res://3dmaterial/StoneBricksSplitflace001.tres" id="3_ytl3h"]
+[ext_resource type="Texture2D" uid="uid://c6g002odwjck6" path="res://assets/3dtextures/goegap_1k.hdr" id="4_mwllb"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/brackeys-proto-controller/proto_controller/proto_controller.tscn" id="5_3y3qf"]
-
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_quulp"]
-sky_top_color = Color(0.26207772, 0.54481375, 0.99999756, 1)
-sky_horizon_color = Color(0.5746756, 0.6712615, 0.862457, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-
-[sub_resource type="Sky" id="Sky_byhsc"]
-sky_material = SubResource("ProceduralSkyMaterial_quulp")
-
-[sub_resource type="Environment" id="Environment_co74m"]
-background_mode = 2
-sky = SubResource("Sky_byhsc")
 
 [sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_ytl3h"]
 _shader_parameters = {
@@ -31,19 +20,31 @@ _shader_parameters = {
 &"region_blend": null
 }
 
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_3y3qf"]
+panorama = ExtResource("4_mwllb")
+
+[sub_resource type="Sky" id="Sky_ytl3h"]
+sky_material = SubResource("PanoramaSkyMaterial_3y3qf")
+
+[sub_resource type="Environment" id="Environment_g8cbx"]
+background_mode = 2
+background_energy_multiplier = 5.0
+sky = SubResource("Sky_ytl3h")
+tonemap_mode = 3
+tonemap_exposure = 0.8
+tonemap_white = 12.0
+
 [node name="DesertStartLandscape" type="Node3D" unique_id=559346519]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1897831727]
-environment = SubResource("Environment_co74m")
-
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=770065585]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 507.46777, 0)
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, -774.5852, 507.46777, 0)
 shadow_enabled = true
 
-[node name="Desert" type="Terrain3D" parent="." unique_id=1998289497]
+[node name="Desert" type="Terrain3D" parent="." unique_id=1998289497 node_paths=PackedStringArray("light_target")]
 data_directory = "res://terrain_data/desertstartlandscape/"
 material = SubResource("Terrain3DMaterial_ytl3h")
 assets = ExtResource("1_co74m")
+light_target = NodePath("../DirectionalLight3D")
 displacement_sharpness = 0.5
 top_level = true
 metadata/_edit_lock_ = true
@@ -58,3 +59,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.083501, 2.1706443, -1.35929
 use_collision = true
 size = Vector3(1, 4.7474976, 29.72464)
 material = ExtResource("3_ytl3h")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=282554254]
+environment = SubResource("Environment_g8cbx")
