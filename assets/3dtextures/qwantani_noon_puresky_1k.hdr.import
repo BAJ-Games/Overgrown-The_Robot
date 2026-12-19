@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6g002odwjck6"
-path.bptc="res://.godot/imported/goegap_1k.hdr-ee0dc608a0801bf4801cd8b67060fa9b.bptc.ctex"
-path.astc="res://.godot/imported/goegap_1k.hdr-ee0dc608a0801bf4801cd8b67060fa9b.astc.ctex"
+uid="uid://jahfhvjv8r75"
+path.bptc="res://.godot/imported/qwantani_noon_puresky_1k.hdr-2207d1f88c08ebb9f6b3cf768d52ece9.bptc.ctex"
+path.astc="res://.godot/imported/qwantani_noon_puresky_1k.hdr-2207d1f88c08ebb9f6b3cf768d52ece9.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/3dtextures/goegap_1k.hdr"
-dest_files=["res://.godot/imported/goegap_1k.hdr-ee0dc608a0801bf4801cd8b67060fa9b.bptc.ctex", "res://.godot/imported/goegap_1k.hdr-ee0dc608a0801bf4801cd8b67060fa9b.astc.ctex"]
+source_file="res://assets/3dtextures/qwantani_noon_puresky_1k.hdr"
+dest_files=["res://.godot/imported/qwantani_noon_puresky_1k.hdr-2207d1f88c08ebb9f6b3cf768d52ece9.bptc.ctex", "res://.godot/imported/qwantani_noon_puresky_1k.hdr-2207d1f88c08ebb9f6b3cf768d52ece9.astc.ctex"]
 
 [params]
 
