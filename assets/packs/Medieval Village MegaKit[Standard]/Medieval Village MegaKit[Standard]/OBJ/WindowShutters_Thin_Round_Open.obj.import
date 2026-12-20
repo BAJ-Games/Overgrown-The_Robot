@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dj0jypnul6dc8"
+path="res://.godot/imported/WindowShutters_Thin_Round_Open.obj-ba0ffe579672855c8b787e999f249adb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/WindowShutters_Thin_Round_Open.obj-ba0ffe579672855c8b787e999f249adb.mesh"]
+
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Round_Open.obj"
+dest_files=["res://.godot/imported/WindowShutters_Thin_Round_Open.obj-ba0ffe579672855c8b787e999f249adb.mesh", "res://.godot/imported/WindowShutters_Thin_Round_Open.obj-ba0ffe579672855c8b787e999f249adb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

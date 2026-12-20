@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cmvd0bj5ykhd"
+path="res://.godot/imported/Window_Roof_Thin.obj-23f3db2e0205546e22766e4fad02c63c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Window_Roof_Thin.obj-23f3db2e0205546e22766e4fad02c63c.mesh"]
+
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/OBJ/Window_Roof_Thin.obj"
+dest_files=["res://.godot/imported/Window_Roof_Thin.obj-23f3db2e0205546e22766e4fad02c63c.mesh", "res://.godot/imported/Window_Roof_Thin.obj-23f3db2e0205546e22766e4fad02c63c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
