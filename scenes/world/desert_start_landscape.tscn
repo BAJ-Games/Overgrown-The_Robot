@@ -100,7 +100,62 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector3(0, 0, 0)]
+"values": [Vector3(0, -1.5707964, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Building1/Collider/BodyDoor1/ColliderDoor1:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_yp7st"]
+resource_name = "door_close"
+length = 1.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Building1/Meshes/Doors/Door_2_Round2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8666667, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -3.0543263, 0), Vector3(0, -2.0943952, 0), Vector3(0, -1.5707964, 0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Building1/Animations/AudioStreamPlayer3D")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("19_rhr84")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Building1/Collider/BodyDoor1/ColliderDoor1:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
 }
 
 [sub_resource type="Animation" id="Animation_l5jyn"]
@@ -138,10 +193,23 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0)
 }
 tracks/1/use_blend = true
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Building1/Collider/BodyDoor1/ColliderDoor1:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.3333334),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_rhr84"]
 _data = {
 &"RESET": SubResource("Animation_rhr84"),
+&"door_close": SubResource("Animation_yp7st"),
 &"door_open": SubResource("Animation_l5jyn")
 }
 
@@ -557,7 +625,7 @@ transform = Transform3D(1, 0, -1.172251e-07, 0, 1, 0, 1.172251e-07, 0, 1, 37.126
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.542499, 0, 0.51889133)
 
 [node name="Door_2_Round2" parent="Building1/Meshes/Doors" unique_id=648161232 instance=ExtResource("4_g8cbx")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 2.432121, 0, 0)
+transform = Transform3D(-4.3711374e-08, 0, -0.9999997, 0, 1, 0, 0.9999997, 0, -4.3711374e-08, 2.432121, 0, 0)
 
 [node name="Floor" type="Node3D" parent="Building1/Meshes" unique_id=1711595334]
 
@@ -1196,9 +1264,10 @@ shape = SubResource("BoxShape3D_0s1rx")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
 [node name="BodyDoor1" type="StaticBody3D" parent="Building1/Collider" unique_id=2069751163]
+transform = Transform3D(-0.08715577, 0, -0.9961947, 0, 1, 0, 0.9961947, 0, -0.08715577, 2.5380867, 0, 0)
 
 [node name="ColliderDoor1" type="CollisionShape3D" parent="Building1/Collider/BodyDoor1" unique_id=1012881495]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 1.3162607, 0.5503411)
+transform = Transform3D(0.99818945, 0, 0.06015411, 0, 1, 0, -0.06015411, 0, 0.99818945, -0.01163888, 1.3162607, 0.50839484)
 shape = SubResource("BoxShape3D_i2ol2")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
