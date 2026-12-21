@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://ej1xrir872wq" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8.gltf" id="9_ar4j1"]
 [ext_resource type="PackedScene" uid="uid://bnhuxb3hrjx6f" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_2x4_RoundTile.gltf" id="10_5sgye"]
 [ext_resource type="PackedScene" uid="uid://drmrrp7qsvjre" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick2.gltf" id="11_ul20v"]
+[ext_resource type="PackedScene" uid="uid://xia7ye4marax" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/glTF/Prop_Vine1.gltf" id="12_y0bc0"]
 
 [sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_ytl3h"]
 _shader_parameters = {
@@ -1127,6 +1128,20 @@ debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.92393, 6.4425535, -12.583435)
 shape = SubResource("BoxShape3D_fwrdw")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
+
+[node name="Decoration" type="Node3D" parent="Building1" unique_id=1819480357]
+
+[node name="Prop_Vine12" parent="Building1/Decoration" unique_id=1296480117 instance=ExtResource("12_y0bc0")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0.11876117, 0.99292284, -5.1912155e-09, 0.99292284, -0.11876117, -4.3402036e-08, 2.5392425, 4.5730886, -3.037922)
+
+[node name="Prop_Vine13" parent="Building1/Decoration" unique_id=300197780 instance=ExtResource("12_y0bc0")]
+transform = Transform3D(-4.371139e-08, 0, -1, -0.07870391, 0.99689806, 3.4402572e-09, 0.99689806, 0.07870391, -4.35758e-08, 2.5392425, 3.5587454, -7.9760222)
+
+[node name="Prop_Vine14" parent="Building1/Decoration" unique_id=1892808341 instance=ExtResource("12_y0bc0")]
+transform = Transform3D(-4.371139e-08, 0, -1, -0.10478971, 0.99449444, 4.5805035e-09, 0.99449444, 0.10478971, -4.3470727e-08, 2.5392425, 3.148602, 4.0364156)
+
+[node name="Prop_Vine15" parent="Building1/Decoration" unique_id=1256277718 instance=ExtResource("12_y0bc0")]
+transform = Transform3D(-4.371139e-08, -4.4164425e-16, -1, 0.09068444, 0.9958797, -3.963942e-09, 0.9958797, -0.09068444, -4.3531283e-08, 2.5392425, 4.2247844, -11.206852)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=282554254]
 environment = SubResource("Environment_g8cbx")
