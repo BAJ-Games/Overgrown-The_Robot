@@ -57,6 +57,18 @@ size = Vector3(0.4879341, 12.798407, 20.74735)
 [sub_resource type="BoxShape3D" id="BoxShape3D_fwrdw"]
 size = Vector3(34.733067, 12.798407, 0.4869566)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_yp7st"]
+size = Vector3(1, 2.9676514, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o7b4h"]
+size = Vector3(1, 2.9676514, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7uyx5"]
+size = Vector3(1.3588867, 2.9676514, 1.2675781)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nmg12"]
+size = Vector3(1, 2.9676514, 1)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_teo8n"]
 size = Vector3(0.168396, 2.671875, 3.886139)
 
@@ -1155,53 +1167,85 @@ debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
 [node name="Decoration" type="Node3D" parent="Building1" unique_id=1819480357]
 
-[node name="Prop_Vine12" parent="Building1/Decoration" unique_id=1296480117 instance=ExtResource("12_y0bc0")]
+[node name="Meshes" type="Node3D" parent="Building1/Decoration" unique_id=1424049882]
+
+[node name="Prop_Vine12" parent="Building1/Decoration/Meshes" unique_id=1296480117 instance=ExtResource("12_y0bc0")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0.11876117, 0.99292284, -5.1912155e-09, 0.99292284, -0.11876117, -4.3402036e-08, 2.5392425, 4.5730886, -3.037922)
 
-[node name="Prop_Vine13" parent="Building1/Decoration" unique_id=300197780 instance=ExtResource("12_y0bc0")]
+[node name="Prop_Vine13" parent="Building1/Decoration/Meshes" unique_id=300197780 instance=ExtResource("12_y0bc0")]
 transform = Transform3D(-4.371139e-08, 0, -1, -0.07870391, 0.99689806, 3.4402572e-09, 0.99689806, 0.07870391, -4.35758e-08, 2.5392425, 3.5587454, -7.9760222)
 
-[node name="Prop_Vine14" parent="Building1/Decoration" unique_id=1892808341 instance=ExtResource("12_y0bc0")]
+[node name="Prop_Vine14" parent="Building1/Decoration/Meshes" unique_id=1892808341 instance=ExtResource("12_y0bc0")]
 transform = Transform3D(-4.371139e-08, 0, -1, -0.10478971, 0.99449444, 4.5805035e-09, 0.99449444, 0.10478971, -4.3470727e-08, 2.5392425, 3.148602, 4.0364156)
 
-[node name="Prop_Vine15" parent="Building1/Decoration" unique_id=1256277718 instance=ExtResource("12_y0bc0")]
+[node name="Prop_Vine15" parent="Building1/Decoration/Meshes" unique_id=1256277718 instance=ExtResource("12_y0bc0")]
 transform = Transform3D(-4.371139e-08, -4.4164425e-16, -1, 0.09068444, 0.9958797, -3.963942e-09, 0.9958797, -0.09068444, -4.3531283e-08, 2.5392425, 4.2247844, -11.206852)
 
-[node name="Bush_Common_Flowers1" parent="Building1/Decoration" unique_id=499411814 instance=ExtResource("13_teo8n")]
+[node name="Bush_Common_Flowers1" parent="Building1/Decoration/Meshes" unique_id=499411814 instance=ExtResource("13_teo8n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6733165, 0, -13.165349)
 
-[node name="Bush_Common_Flowers2" parent="Building1/Decoration" unique_id=1635399475 instance=ExtResource("13_teo8n")]
+[node name="Bush_Common_Flowers2" parent="Building1/Decoration/Meshes" unique_id=1635399475 instance=ExtResource("13_teo8n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6733165, 0, 8.30819)
 
-[node name="Bush_Common_Flowers3" parent="Building1/Decoration" unique_id=95502085 instance=ExtResource("13_teo8n")]
+[node name="Bush_Common_Flowers3" parent="Building1/Decoration/Meshes" unique_id=95502085 instance=ExtResource("13_teo8n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.213161, 0, 6.202342)
 
-[node name="Bush_Common_Flowers4" parent="Building1/Decoration" unique_id=92292667 instance=ExtResource("13_teo8n")]
+[node name="Bush_Common_Flowers4" parent="Building1/Decoration/Meshes" unique_id=92292667 instance=ExtResource("13_teo8n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.213161, 0, -10.090382)
 
-[node name="DeadTree_12" parent="Building1/Decoration" unique_id=118729683 instance=ExtResource("14_jbwcm")]
+[node name="DeadTree_12" parent="Building1/Decoration/Meshes" unique_id=118729683 instance=ExtResource("14_jbwcm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.819692, 0, -7.2616906)
 
-[node name="DeadTree_13" parent="Building1/Decoration" unique_id=1698009010 instance=ExtResource("14_jbwcm")]
+[node name="DeadTree_13" parent="Building1/Decoration/Meshes" unique_id=1698009010 instance=ExtResource("14_jbwcm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.819692, 0, 5.386415)
 
-[node name="DeadTree_22" parent="Building1/Decoration" unique_id=648888419 instance=ExtResource("15_5aykk")]
+[node name="DeadTree_22" parent="Building1/Decoration/Meshes" unique_id=648888419 instance=ExtResource("15_5aykk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4605589, 0, -17.45543)
 
-[node name="DeadTree_23" parent="Building1/Decoration" unique_id=272200476 instance=ExtResource("15_5aykk")]
+[node name="DeadTree_23" parent="Building1/Decoration/Meshes" unique_id=272200476 instance=ExtResource("15_5aykk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4605589, 0, 12.540346)
 
-[node name="Grass_Wispy_Tall2" parent="Building1/Decoration" unique_id=1201639380 instance=ExtResource("16_s7vrc")]
+[node name="Grass_Wispy_Tall2" parent="Building1/Decoration/Meshes" unique_id=1201639380 instance=ExtResource("16_s7vrc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.937613, 0, -3.4568715)
 
-[node name="Grass_Wispy_Tall3" parent="Building1/Decoration" unique_id=1247572619 instance=ExtResource("16_s7vrc")]
+[node name="Grass_Wispy_Tall3" parent="Building1/Decoration/Meshes" unique_id=1247572619 instance=ExtResource("16_s7vrc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.575205, 0, -2.1850452)
 
-[node name="Grass_Wispy_Tall4" parent="Building1/Decoration" unique_id=1407785521 instance=ExtResource("16_s7vrc")]
+[node name="Grass_Wispy_Tall4" parent="Building1/Decoration/Meshes" unique_id=1407785521 instance=ExtResource("16_s7vrc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.575205, 0, 3.716751)
 
-[node name="Grass_Wispy_Tall5" parent="Building1/Decoration" unique_id=2009796487 instance=ExtResource("16_s7vrc")]
+[node name="Grass_Wispy_Tall5" parent="Building1/Decoration/Meshes" unique_id=2009796487 instance=ExtResource("16_s7vrc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.669622, 0, 5.0707197)
+
+[node name="Collider" type="Node3D" parent="Building1/Decoration" unique_id=217751]
+
+[node name="TreeFrontRight" type="StaticBody3D" parent="Building1/Decoration/Collider" unique_id=286570051]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Building1/Decoration/Collider/TreeFrontRight" unique_id=144340908]
+transform = Transform3D(0.9999799, 0.002236454, 0.005928062, -0.0022833368, 0.9999661, 0.007913481, -0.005910162, -0.007926859, 0.9999511, -6.908657, 1.6359411, 5.423502)
+shape = SubResource("BoxShape3D_yp7st")
+debug_color = Color(0.6821691, 0.49813938, 7.70092e-07, 0.5882353)
+
+[node name="TreeBackRight" type="StaticBody3D" parent="Building1/Decoration/Collider" unique_id=149127313]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Building1/Decoration/Collider/TreeBackRight" unique_id=643264691]
+transform = Transform3D(0.9999799, 0.002236454, 0.005928062, -0.0022833368, 0.9999661, 0.007913481, -0.005910162, -0.007926859, 0.9999511, -0.29108143, 1.6359411, 12.78607)
+shape = SubResource("BoxShape3D_o7b4h")
+debug_color = Color(0.6821691, 0.49813938, 7.70092e-07, 0.5882353)
+
+[node name="TreeBackLeft" type="StaticBody3D" parent="Building1/Decoration/Collider" unique_id=255319806]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Building1/Decoration/Collider/TreeBackLeft" unique_id=647870702]
+transform = Transform3D(0.9999799, 0.002236454, 0.005928062, -0.0022833368, 0.9999661, 0.007913481, -0.005910162, -0.007926859, 0.9999511, -0.38231978, 1.6374096, -17.556713)
+shape = SubResource("BoxShape3D_7uyx5")
+debug_color = Color(0.6821691, 0.49813938, 7.70092e-07, 0.5882353)
+
+[node name="TreeFrontLeft" type="StaticBody3D" parent="Building1/Decoration/Collider" unique_id=8922006]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Building1/Decoration/Collider/TreeFrontLeft" unique_id=1208856284]
+transform = Transform3D(0.9999799, 0.002236454, 0.005928062, -0.0022833368, 0.9999661, 0.007913481, -0.005910162, -0.007926859, 0.9999511, -6.958745, 1.6359411, -7.236386)
+shape = SubResource("BoxShape3D_nmg12")
+debug_color = Color(0.6821691, 0.49813938, 7.70092e-07, 0.5882353)
 
 [node name="Fence" type="Node3D" parent="Building1" unique_id=1581431722]
 
