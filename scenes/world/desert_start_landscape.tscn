@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://csruf05ypn5xb" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/DeadTree_2.gltf" id="15_5aykk"]
 [ext_resource type="PackedScene" uid="uid://c120i8aythskg" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/Grass_Wispy_Tall.gltf" id="16_s7vrc"]
 [ext_resource type="PackedScene" uid="uid://be1ojb68h2s5y" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/RockPath_Square_Wide.gltf" id="18_l5jyn"]
+[ext_resource type="AudioStream" uid="uid://caeovov30lut7" path="res://assets/sfx/universfield-creaking-door-03-487855.mp3" id="19_rhr84"]
 
 [sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_ytl3h"]
 _shader_parameters = {
@@ -86,6 +87,63 @@ size = Vector3(0.168396, 2.671875, 2.0800507)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rhr84"]
 size = Vector3(0.168396, 2.671875, 7.594964)
+
+[sub_resource type="Animation" id="Animation_rhr84"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Building1/Meshes/Doors/Door_2_Round2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_l5jyn"]
+resource_name = "door_open"
+length = 1.4
+markers = [{
+"color": Color(0, 0, 0, 1),
+"name": &"closed",
+"time": -1.2
+}]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Building1/Meshes/Doors/Door_2_Round2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.93333334, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -1.5707964, 0), Vector3(0, -2.0943952, 0), Vector3(0, -3.0543263, 0)]
+}
+tracks/1/type = "audio"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Building1/Animations/AudioStreamPlayer3D")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("19_rhr84")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/1/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rhr84"]
+_data = {
+&"RESET": SubResource("Animation_rhr84"),
+&"door_open": SubResource("Animation_l5jyn")
+}
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_3y3qf"]
 panorama = ExtResource("4_mwllb")
@@ -499,7 +557,7 @@ transform = Transform3D(1, 0, -1.172251e-07, 0, 1, 0, 1.172251e-07, 0, 1, 37.126
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.542499, 0, 0.51889133)
 
 [node name="Door_2_Round2" parent="Building1/Meshes/Doors" unique_id=648161232 instance=ExtResource("4_g8cbx")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.6045327, 0, 0.007061124)
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 2.432121, 0, 0)
 
 [node name="Floor" type="Node3D" parent="Building1/Meshes" unique_id=1711595334]
 
@@ -1353,6 +1411,14 @@ transform = Transform3D(0.9999944, -0.00018347889, -0.0033532735, 0.00016796599,
 
 [node name="RockPath_Square_Wide8" parent="Building1/Path" unique_id=1419245271 instance=ExtResource("18_l5jyn")]
 transform = Transform3D(0.9999944, -0.00018347889, -0.0033532735, 0.00016796599, 0.9999893, -0.004620798, 0.0033540865, 0.0046202084, 0.99998367, -10.88254, 0, 0.31005478)
+
+[node name="Animations" type="Node3D" parent="Building1" unique_id=1775767049]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Building1/Animations" unique_id=363241977]
+root_node = NodePath("../../..")
+libraries/ = SubResource("AnimationLibrary_rhr84")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Building1/Animations" unique_id=244074489]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=282554254]
 environment = SubResource("Environment_g8cbx")
