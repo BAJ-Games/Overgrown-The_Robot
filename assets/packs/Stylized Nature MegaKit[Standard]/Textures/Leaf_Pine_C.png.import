@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://buhl52mko28xa"
-path.s3tc="res://.godot/imported/Leaf_Pine_C.png-9d8b889b083a49bf5a157b54685e5649.s3tc.ctex"
-path.etc2="res://.godot/imported/Leaf_Pine_C.png-9d8b889b083a49bf5a157b54685e5649.etc2.ctex"
+path.s3tc="res://.godot/imported/Leaf_Pine_C.png-6cb6c8d106cc304dc6c308e6b71b4388.s3tc.ctex"
+path.etc2="res://.godot/imported/Leaf_Pine_C.png-6cb6c8d106cc304dc6c308e6b71b4388.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Leaf_Pine_C.png"
-dest_files=["res://.godot/imported/Leaf_Pine_C.png-9d8b889b083a49bf5a157b54685e5649.s3tc.ctex", "res://.godot/imported/Leaf_Pine_C.png-9d8b889b083a49bf5a157b54685e5649.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Leaf_Pine_C.png"
+dest_files=["res://.godot/imported/Leaf_Pine_C.png-6cb6c8d106cc304dc6c308e6b71b4388.s3tc.ctex", "res://.godot/imported/Leaf_Pine_C.png-6cb6c8d106cc304dc6c308e6b71b4388.etc2.ctex"]
 
 [params]
 

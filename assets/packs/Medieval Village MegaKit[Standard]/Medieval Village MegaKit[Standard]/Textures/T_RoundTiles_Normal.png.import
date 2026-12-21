@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cu66cqyqb4jct"
-path.s3tc="res://.godot/imported/T_RoundTiles_Normal.png-e64056278a02cc0ac2a9d3393332521e.s3tc.ctex"
-path.etc2="res://.godot/imported/T_RoundTiles_Normal.png-e64056278a02cc0ac2a9d3393332521e.etc2.ctex"
+path.s3tc="res://.godot/imported/T_RoundTiles_Normal.png-96749a4b755c708b5104b6c7df98fa1f.s3tc.ctex"
+path.etc2="res://.godot/imported/T_RoundTiles_Normal.png-96749a4b755c708b5104b6c7df98fa1f.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_RoundTiles_Normal.png"
-dest_files=["res://.godot/imported/T_RoundTiles_Normal.png-e64056278a02cc0ac2a9d3393332521e.s3tc.ctex", "res://.godot/imported/T_RoundTiles_Normal.png-e64056278a02cc0ac2a9d3393332521e.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_RoundTiles_Normal.png"
+dest_files=["res://.godot/imported/T_RoundTiles_Normal.png-96749a4b755c708b5104b6c7df98fa1f.s3tc.ctex", "res://.godot/imported/T_RoundTiles_Normal.png-96749a4b755c708b5104b6c7df98fa1f.etc2.ctex"]
 
 [params]
 

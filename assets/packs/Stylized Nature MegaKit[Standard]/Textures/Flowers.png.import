@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cb8ytdljjwq0d"
-path.s3tc="res://.godot/imported/Flowers.png-4b123c3da60d28067e73659b770732ac.s3tc.ctex"
-path.etc2="res://.godot/imported/Flowers.png-4b123c3da60d28067e73659b770732ac.etc2.ctex"
+path.s3tc="res://.godot/imported/Flowers.png-4c010e8e5fc128ba503afb6b841eb3f1.s3tc.ctex"
+path.etc2="res://.godot/imported/Flowers.png-4c010e8e5fc128ba503afb6b841eb3f1.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Flowers.png"
-dest_files=["res://.godot/imported/Flowers.png-4b123c3da60d28067e73659b770732ac.s3tc.ctex", "res://.godot/imported/Flowers.png-4b123c3da60d28067e73659b770732ac.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Flowers.png"
+dest_files=["res://.godot/imported/Flowers.png-4c010e8e5fc128ba503afb6b841eb3f1.s3tc.ctex", "res://.godot/imported/Flowers.png-4c010e8e5fc128ba503afb6b841eb3f1.etc2.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwrsggdlh5use"
-path.s3tc="res://.godot/imported/T_RockTrim_BaseColor.png-3a5718278efb8a840381c02797e3724b.s3tc.ctex"
-path.etc2="res://.godot/imported/T_RockTrim_BaseColor.png-3a5718278efb8a840381c02797e3724b.etc2.ctex"
+path.s3tc="res://.godot/imported/T_RockTrim_BaseColor.png-e359c8d5b8b13fa8dadb7bf8ee12b102.s3tc.ctex"
+path.etc2="res://.godot/imported/T_RockTrim_BaseColor.png-e359c8d5b8b13fa8dadb7bf8ee12b102.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_RockTrim_BaseColor.png"
-dest_files=["res://.godot/imported/T_RockTrim_BaseColor.png-3a5718278efb8a840381c02797e3724b.s3tc.ctex", "res://.godot/imported/T_RockTrim_BaseColor.png-3a5718278efb8a840381c02797e3724b.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_BaseColor.png"
+dest_files=["res://.godot/imported/T_RockTrim_BaseColor.png-e359c8d5b8b13fa8dadb7bf8ee12b102.s3tc.ctex", "res://.godot/imported/T_RockTrim_BaseColor.png-e359c8d5b8b13fa8dadb7bf8ee12b102.etc2.ctex"]
 
 [params]
 

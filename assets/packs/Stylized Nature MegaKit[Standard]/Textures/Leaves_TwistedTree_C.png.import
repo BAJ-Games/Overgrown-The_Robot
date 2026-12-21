@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cka73vlivhx61"
-path.s3tc="res://.godot/imported/Leaves_TwistedTree_C.png-f6e8a532858fc8c9f74b563d1d33f1ce.s3tc.ctex"
-path.etc2="res://.godot/imported/Leaves_TwistedTree_C.png-f6e8a532858fc8c9f74b563d1d33f1ce.etc2.ctex"
+path.s3tc="res://.godot/imported/Leaves_TwistedTree_C.png-3619a70eddfe6d04c302611572435f94.s3tc.ctex"
+path.etc2="res://.godot/imported/Leaves_TwistedTree_C.png-3619a70eddfe6d04c302611572435f94.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Leaves_TwistedTree_C.png"
-dest_files=["res://.godot/imported/Leaves_TwistedTree_C.png-f6e8a532858fc8c9f74b563d1d33f1ce.s3tc.ctex", "res://.godot/imported/Leaves_TwistedTree_C.png-f6e8a532858fc8c9f74b563d1d33f1ce.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Leaves_TwistedTree_C.png"
+dest_files=["res://.godot/imported/Leaves_TwistedTree_C.png-3619a70eddfe6d04c302611572435f94.s3tc.ctex", "res://.godot/imported/Leaves_TwistedTree_C.png-3619a70eddfe6d04c302611572435f94.etc2.ctex"]
 
 [params]
 

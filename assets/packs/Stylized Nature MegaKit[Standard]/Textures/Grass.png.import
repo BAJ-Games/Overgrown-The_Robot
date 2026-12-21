@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgcrbuk2a1508"
-path.s3tc="res://.godot/imported/Grass.png-f606162fb9e9cd89c7b5ed4305ade057.s3tc.ctex"
-path.etc2="res://.godot/imported/Grass.png-f606162fb9e9cd89c7b5ed4305ade057.etc2.ctex"
+path.s3tc="res://.godot/imported/Grass.png-e0d4e9f6d23e583637d30a995f8eb764.s3tc.ctex"
+path.etc2="res://.godot/imported/Grass.png-e0d4e9f6d23e583637d30a995f8eb764.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Grass.png"
-dest_files=["res://.godot/imported/Grass.png-f606162fb9e9cd89c7b5ed4305ade057.s3tc.ctex", "res://.godot/imported/Grass.png-f606162fb9e9cd89c7b5ed4305ade057.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Grass.png"
+dest_files=["res://.godot/imported/Grass.png-e0d4e9f6d23e583637d30a995f8eb764.s3tc.ctex", "res://.godot/imported/Grass.png-e0d4e9f6d23e583637d30a995f8eb764.etc2.ctex"]
 
 [params]
 

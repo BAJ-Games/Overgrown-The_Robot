@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8b2tuf8dfh1k"
-path.s3tc="res://.godot/imported/T_UnevenBrick_Normal.png-8064df538779c42e8764ef55106124bd.s3tc.ctex"
-path.etc2="res://.godot/imported/T_UnevenBrick_Normal.png-8064df538779c42e8764ef55106124bd.etc2.ctex"
+path.s3tc="res://.godot/imported/T_UnevenBrick_Normal.png-ef361b9c0c85ee86c5ee2f6a1623932d.s3tc.ctex"
+path.etc2="res://.godot/imported/T_UnevenBrick_Normal.png-ef361b9c0c85ee86c5ee2f6a1623932d.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_UnevenBrick_Normal.png"
-dest_files=["res://.godot/imported/T_UnevenBrick_Normal.png-8064df538779c42e8764ef55106124bd.s3tc.ctex", "res://.godot/imported/T_UnevenBrick_Normal.png-8064df538779c42e8764ef55106124bd.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_UnevenBrick_Normal.png"
+dest_files=["res://.godot/imported/T_UnevenBrick_Normal.png-ef361b9c0c85ee86c5ee2f6a1623932d.s3tc.ctex", "res://.godot/imported/T_UnevenBrick_Normal.png-ef361b9c0c85ee86c5ee2f6a1623932d.etc2.ctex"]
 
 [params]
 

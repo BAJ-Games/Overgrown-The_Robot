@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://x6jv8ii0bv25"
-path.s3tc="res://.godot/imported/T_RockTrim_Normal.png-ebfffe2e77dea963b0300c937467902b.s3tc.ctex"
-path.etc2="res://.godot/imported/T_RockTrim_Normal.png-ebfffe2e77dea963b0300c937467902b.etc2.ctex"
+path.s3tc="res://.godot/imported/T_RockTrim_Normal.png-a6f94282f5e981c85587a3044a2b3878.s3tc.ctex"
+path.etc2="res://.godot/imported/T_RockTrim_Normal.png-a6f94282f5e981c85587a3044a2b3878.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_RockTrim_Normal.png"
-dest_files=["res://.godot/imported/T_RockTrim_Normal.png-ebfffe2e77dea963b0300c937467902b.s3tc.ctex", "res://.godot/imported/T_RockTrim_Normal.png-ebfffe2e77dea963b0300c937467902b.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_Normal.png"
+dest_files=["res://.godot/imported/T_RockTrim_Normal.png-a6f94282f5e981c85587a3044a2b3878.s3tc.ctex", "res://.godot/imported/T_RockTrim_Normal.png-a6f94282f5e981c85587a3044a2b3878.etc2.ctex"]
 
 [params]
 

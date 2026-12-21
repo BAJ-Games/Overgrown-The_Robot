@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwx7k35fdhwk4"
-path.s3tc="res://.godot/imported/Bark_NormalTree.png-e9923591de81d954377eec15620fdfa2.s3tc.ctex"
-path.etc2="res://.godot/imported/Bark_NormalTree.png-e9923591de81d954377eec15620fdfa2.etc2.ctex"
+path.s3tc="res://.godot/imported/Bark_NormalTree.png-7bb6cdfdec88fe43817b62d12fcbb62e.s3tc.ctex"
+path.etc2="res://.godot/imported/Bark_NormalTree.png-7bb6cdfdec88fe43817b62d12fcbb62e.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Bark_NormalTree.png"
-dest_files=["res://.godot/imported/Bark_NormalTree.png-e9923591de81d954377eec15620fdfa2.s3tc.ctex", "res://.godot/imported/Bark_NormalTree.png-e9923591de81d954377eec15620fdfa2.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Bark_NormalTree.png"
+dest_files=["res://.godot/imported/Bark_NormalTree.png-7bb6cdfdec88fe43817b62d12fcbb62e.s3tc.ctex", "res://.godot/imported/Bark_NormalTree.png-7bb6cdfdec88fe43817b62d12fcbb62e.etc2.ctex"]
 
 [params]
 
