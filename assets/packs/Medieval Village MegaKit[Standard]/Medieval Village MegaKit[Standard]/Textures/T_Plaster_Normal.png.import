@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ca177jo1uv345"
-path.s3tc="res://.godot/imported/T_Plaster_Normal.png-dac74f212956d1977a642de93306fe0b.s3tc.ctex"
-path.etc2="res://.godot/imported/T_Plaster_Normal.png-dac74f212956d1977a642de93306fe0b.etc2.ctex"
+path.s3tc="res://.godot/imported/T_Plaster_Normal.png-ad6b9df1095b0bbbd9087207c3bd0f0d.s3tc.ctex"
+path.etc2="res://.godot/imported/T_Plaster_Normal.png-ad6b9df1095b0bbbd9087207c3bd0f0d.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_Plaster_Normal.png"
-dest_files=["res://.godot/imported/T_Plaster_Normal.png-dac74f212956d1977a642de93306fe0b.s3tc.ctex", "res://.godot/imported/T_Plaster_Normal.png-dac74f212956d1977a642de93306fe0b.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_Plaster_Normal.png"
+dest_files=["res://.godot/imported/T_Plaster_Normal.png-ad6b9df1095b0bbbd9087207c3bd0f0d.s3tc.ctex", "res://.godot/imported/T_Plaster_Normal.png-ad6b9df1095b0bbbd9087207c3bd0f0d.etc2.ctex"]
 
 [params]
 

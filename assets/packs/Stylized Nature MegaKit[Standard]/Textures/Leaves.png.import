@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://mxpdja0ltydk"
-path.s3tc="res://.godot/imported/Leaves.png-98a48c33465d1d81e9e4bb0b132b4d9f.s3tc.ctex"
-path.etc2="res://.godot/imported/Leaves.png-98a48c33465d1d81e9e4bb0b132b4d9f.etc2.ctex"
+path.s3tc="res://.godot/imported/Leaves.png-93f6ac16f4e7e578e5526f639ee2a715.s3tc.ctex"
+path.etc2="res://.godot/imported/Leaves.png-93f6ac16f4e7e578e5526f639ee2a715.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Leaves.png"
-dest_files=["res://.godot/imported/Leaves.png-98a48c33465d1d81e9e4bb0b132b4d9f.s3tc.ctex", "res://.godot/imported/Leaves.png-98a48c33465d1d81e9e4bb0b132b4d9f.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Leaves.png"
+dest_files=["res://.godot/imported/Leaves.png-93f6ac16f4e7e578e5526f639ee2a715.s3tc.ctex", "res://.godot/imported/Leaves.png-93f6ac16f4e7e578e5526f639ee2a715.etc2.ctex"]
 
 [params]
 

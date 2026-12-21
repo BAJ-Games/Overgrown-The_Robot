@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bx8py3bvtb1j4"
-path.s3tc="res://.godot/imported/Mushrooms.png-f74cd9b5ba85f6ee9e8ca5340948e2b2.s3tc.ctex"
-path.etc2="res://.godot/imported/Mushrooms.png-f74cd9b5ba85f6ee9e8ca5340948e2b2.etc2.ctex"
+path.s3tc="res://.godot/imported/Mushrooms.png-567ca044ff90fe435be39cddfce887bd.s3tc.ctex"
+path.etc2="res://.godot/imported/Mushrooms.png-567ca044ff90fe435be39cddfce887bd.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Mushrooms.png"
-dest_files=["res://.godot/imported/Mushrooms.png-f74cd9b5ba85f6ee9e8ca5340948e2b2.s3tc.ctex", "res://.godot/imported/Mushrooms.png-f74cd9b5ba85f6ee9e8ca5340948e2b2.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Mushrooms.png"
+dest_files=["res://.godot/imported/Mushrooms.png-567ca044ff90fe435be39cddfce887bd.s3tc.ctex", "res://.godot/imported/Mushrooms.png-567ca044ff90fe435be39cddfce887bd.etc2.ctex"]
 
 [params]
 

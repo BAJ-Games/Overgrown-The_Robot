@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dx45v3pjiwnm"
-path.s3tc="res://.godot/imported/Bark_TwistedTree_Normal.png-d4644f4ae3e54835062f2473468ec45f.s3tc.ctex"
-path.etc2="res://.godot/imported/Bark_TwistedTree_Normal.png-d4644f4ae3e54835062f2473468ec45f.etc2.ctex"
+path.s3tc="res://.godot/imported/Bark_TwistedTree_Normal.png-d4048f6dfc1ceebffdc5ae4eda8d3cf4.s3tc.ctex"
+path.etc2="res://.godot/imported/Bark_TwistedTree_Normal.png-d4048f6dfc1ceebffdc5ae4eda8d3cf4.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Bark_TwistedTree_Normal.png"
-dest_files=["res://.godot/imported/Bark_TwistedTree_Normal.png-d4644f4ae3e54835062f2473468ec45f.s3tc.ctex", "res://.godot/imported/Bark_TwistedTree_Normal.png-d4644f4ae3e54835062f2473468ec45f.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Bark_TwistedTree_Normal.png"
+dest_files=["res://.godot/imported/Bark_TwistedTree_Normal.png-d4048f6dfc1ceebffdc5ae4eda8d3cf4.s3tc.ctex", "res://.godot/imported/Bark_TwistedTree_Normal.png-d4048f6dfc1ceebffdc5ae4eda8d3cf4.etc2.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qaoo3bggjnj4"
-path.s3tc="res://.godot/imported/T_RedBrick_BaseColor.png-252aaa5b6a92189d3552b9ad152eb926.s3tc.ctex"
-path.etc2="res://.godot/imported/T_RedBrick_BaseColor.png-252aaa5b6a92189d3552b9ad152eb926.etc2.ctex"
+path.s3tc="res://.godot/imported/T_RedBrick_BaseColor.png-a49c43042bc771f2efe68764f024ca6c.s3tc.ctex"
+path.etc2="res://.godot/imported/T_RedBrick_BaseColor.png-a49c43042bc771f2efe68764f024ca6c.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/textures/T_RedBrick_BaseColor.png"
-dest_files=["res://.godot/imported/T_RedBrick_BaseColor.png-252aaa5b6a92189d3552b9ad152eb926.s3tc.ctex", "res://.godot/imported/T_RedBrick_BaseColor.png-252aaa5b6a92189d3552b9ad152eb926.etc2.ctex"]
+source_file="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_RedBrick_BaseColor.png"
+dest_files=["res://.godot/imported/T_RedBrick_BaseColor.png-a49c43042bc771f2efe68764f024ca6c.s3tc.ctex", "res://.godot/imported/T_RedBrick_BaseColor.png-a49c43042bc771f2efe68764f024ca6c.etc2.ctex"]
 
 [params]
 

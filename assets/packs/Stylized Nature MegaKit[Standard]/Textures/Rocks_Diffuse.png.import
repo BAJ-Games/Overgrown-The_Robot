@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://deekfr0vhx7ax"
-path.s3tc="res://.godot/imported/Rocks_Diffuse.png-590e552a2706f6a06f9f1f9680b1f793.s3tc.ctex"
-path.etc2="res://.godot/imported/Rocks_Diffuse.png-590e552a2706f6a06f9f1f9680b1f793.etc2.ctex"
+path.s3tc="res://.godot/imported/Rocks_Diffuse.png-ea8f302621bc1d9b979b27d0227f8502.s3tc.ctex"
+path.etc2="res://.godot/imported/Rocks_Diffuse.png-ea8f302621bc1d9b979b27d0227f8502.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/textures/Rocks_Diffuse.png"
-dest_files=["res://.godot/imported/Rocks_Diffuse.png-590e552a2706f6a06f9f1f9680b1f793.s3tc.ctex", "res://.godot/imported/Rocks_Diffuse.png-590e552a2706f6a06f9f1f9680b1f793.etc2.ctex"]
+source_file="res://assets/packs/Stylized Nature MegaKit[Standard]/Textures/Rocks_Diffuse.png"
+dest_files=["res://.godot/imported/Rocks_Diffuse.png-ea8f302621bc1d9b979b27d0227f8502.s3tc.ctex", "res://.godot/imported/Rocks_Diffuse.png-ea8f302621bc1d9b979b27d0227f8502.etc2.ctex"]
 
 [params]
 
