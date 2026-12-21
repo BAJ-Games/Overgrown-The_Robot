@@ -30,16 +30,25 @@ _shader_parameters = {
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eh8p0"]
-size = Vector3(0.3981018, 3.052782, 12.116059)
+size = Vector3(0.3981018, 12.798407, 12.116059)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_62rkt"]
-size = Vector3(0.3981018, 3.052782, 6.075333)
+size = Vector3(0.3981018, 12.815502, 6.075333)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0s1rx"]
-size = Vector3(0.3981018, 0.58764946, 1.7179949)
+size = Vector3(0.3981018, 10.376039, 1.7179949)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_i2ol2"]
 size = Vector3(0.3981018, 2.510804, 1.7179949)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ul20v"]
+size = Vector3(34.846962, 12.798407, 0.5880356)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y0bc0"]
+size = Vector3(0.4879341, 12.798407, 20.74735)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fwrdw"]
+size = Vector3(34.733067, 12.798407, 0.4869566)
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_3y3qf"]
 panorama = ExtResource("4_mwllb")
@@ -1073,21 +1082,21 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 37.1
 [node name="BodyWall1LeftSide" type="StaticBody3D" parent="Building1/Collider" unique_id=1275337784]
 
 [node name="ColliderWall1LeftSide" type="CollisionShape3D" parent="Building1/Collider/BodyWall1LeftSide" unique_id=1200220242]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 1.5697412, -6.379489)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 6.4425535, -6.379489)
 shape = SubResource("BoxShape3D_eh8p0")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
 [node name="BodyWall1RightSide" type="StaticBody3D" parent="Building1/Collider" unique_id=667420748]
 
 [node name="ColliderWall1RightSide" type="CollisionShape3D" parent="Building1/Collider/BodyWall1RightSide" unique_id=106246447]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 1.5871055, 4.4316807)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 6.4684653, 4.4316807)
 shape = SubResource("BoxShape3D_62rkt")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
 [node name="BodyWall1Top" type="StaticBody3D" parent="Building1/Collider" unique_id=677370512]
 
 [node name="ColliderWall1Top" type="CollisionShape3D" parent="Building1/Collider/BodyWall1Top" unique_id=1943298325]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 2.8118353, 0.54019797)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 7.7060294, 0.54019797)
 shape = SubResource("BoxShape3D_0s1rx")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
@@ -1096,6 +1105,27 @@ debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 [node name="ColliderDoor1" type="CollisionShape3D" parent="Building1/Collider/BodyDoor1" unique_id=1012881495]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6425533, 1.3162607, 0.5503411)
 shape = SubResource("BoxShape3D_i2ol2")
+debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
+
+[node name="BodyWall2" type="StaticBody3D" parent="Building1/Collider" unique_id=1198234832]
+
+[node name="ColliderWall2" type="CollisionShape3D" parent="Building1/Collider/BodyWall2" unique_id=1295160778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.866983, 6.4425535, 7.62642)
+shape = SubResource("BoxShape3D_ul20v")
+debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
+
+[node name="BodyWall3" type="StaticBody3D" parent="Building1/Collider" unique_id=460907633]
+
+[node name="ColliderWall3" type="CollisionShape3D" parent="Building1/Collider/BodyWall3" unique_id=1879738217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.046497, 6.4425535, -2.4532375)
+shape = SubResource("BoxShape3D_y0bc0")
+debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
+
+[node name="BodyWall4" type="StaticBody3D" parent="Building1/Collider" unique_id=1935814309]
+
+[node name="ColliderWall4" type="CollisionShape3D" parent="Building1/Collider/BodyWall4" unique_id=1743917422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.92393, 6.4425535, -12.583435)
+shape = SubResource("BoxShape3D_fwrdw")
 debug_color = Color(0.83560663, 0.0011443567, 0.9194402, 0.6862745)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=282554254]
