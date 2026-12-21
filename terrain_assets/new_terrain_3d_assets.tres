@@ -3,13 +3,33 @@
 [ext_resource type="PackedScene" uid="uid://c1o2jo8of75td" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/Pebble_Round_1.gltf" id="1_7vswp"]
 [ext_resource type="Texture2D" uid="uid://bbruy7huatfl6" path="res://assets/3dtextures/GroundSand005/GroundSand005_COL_2K_upscaled.jpg" id="1_m15pm"]
 [ext_resource type="Texture2D" uid="uid://clnplc6r4whiv" path="res://assets/3dtextures/GroundSand005/GroundSand005_NRM_2K_upscaled.jpg" id="2_a1g4m"]
+[ext_resource type="PackedScene" uid="uid://b0dsgb53i161r" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/Rock_Medium_1.gltf" id="2_avvia"]
 [ext_resource type="Texture2D" uid="uid://8kio2nqx8mdc" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/T_UnevenBrick_BaseColor.png" id="3_a1g4m"]
+[ext_resource type="PackedScene" uid="uid://brekyr2avu6gf" path="res://assets/packs/Stylized Nature MegaKit[Standard]/glTF/DeadTree_1.gltf" id="3_w2mbb"]
 [ext_resource type="Texture2D" uid="uid://pkdet55dqq4y" path="res://assets/packs/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/Textures/Normals Godot-Unity/T_UnevenBrick_Normal.png" id="13_suwsu"]
 
 [sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_a1g4m"]
 name = "Pebble_Round_1"
 scene_file = ExtResource("1_7vswp")
 density = 10.0
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_w2mbb"]
+name = "Rock_Medium_1"
+id = 1
+scene_file = ExtResource("2_avvia")
+density = 0.5
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_gnjq7"]
+name = "DeadTree_1"
+id = 2
+scene_file = ExtResource("3_w2mbb")
+density = 1.0
 last_lod = 0
 last_shadow_lod = 0
 lod0_range = 128.0
@@ -27,5 +47,5 @@ normal_texture = ExtResource("13_suwsu")
 uv_scale = 1.0
 
 [resource]
-mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_a1g4m")])
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_a1g4m"), SubResource("Terrain3DMeshAsset_w2mbb"), SubResource("Terrain3DMeshAsset_gnjq7")])
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_vg0eb"), SubResource("Terrain3DTextureAsset_7vswp")])
